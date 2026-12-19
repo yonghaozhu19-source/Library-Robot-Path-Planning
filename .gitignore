@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.spec
+.venv/
+.env
+.idea/
+.vscode/
+.ruff_cache/
+build/
+dist/
+实验记录/
+*.exe
+*.zip
+.DS_Store
